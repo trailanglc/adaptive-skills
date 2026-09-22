@@ -1,0 +1,16 @@
+adaptive-skills
+Copyright 2026 trailanglc
+
+This repository is licensed under the Apache License, Version 2.0.
+
+Third-party materials:
+
+- adaptive-ui-design/ bundles selected craft, templates, and reference skills
+  from Open Design (https://github.com/nexu-io/open-design) under Apache-2.0.
+  See adaptive-ui-design/LICENSE, adaptive-ui-design/SOURCE.md, and nested
+  LICENSE files under adaptive-ui-design/upstream/.
+
+- adaptive-system-design/ is an independent adaptation informed by The System
+  Design Primer (https://github.com/donnemartin/system-design-primer),
+  Copyright 2017 Donne Martin, licensed under CC BY 4.0. See
+  adaptive-system-design/references/sources.md.
