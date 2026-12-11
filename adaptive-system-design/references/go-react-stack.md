@@ -27,7 +27,7 @@ Define how the user identity reaches Go and how Go verifies it. Never trust an a
 
 Start with HTTP and JSON when suitable; use another protocol only for a stated need. Specify request/response shapes, status codes, errors, pagination, timestamps, nullability, and identifiers at the changed boundary.
 
-Use a maintained API schema and generated client types when their maintenance benefit justifies the tooling. TypeScript types do not validate network data at runtime. Avoid loss of precision when Go integers exceed JavaScript's safe integer range; encode such identifiers or values using an explicit compatible representation. Represent monetary values with an agreed exact format.
+Apply the contract rules in `api-contracts.md`, including how to choose a code-first export or a spec-first schema for the language and framework in use. For this Go backend, pick a generator that matches the router or framework already in the repository and the client language. The Go preference does not make a Go generator the default for other backends. TypeScript types do not validate network data at runtime. Avoid loss of precision when Go integers exceed JavaScript's safe integer range; encode such identifiers or values using an explicit compatible representation. Represent monetary values with an agreed exact format.
 
 Keep client and API compatible during staged deployment. Validate at least one realistic client-to-Go flow and relevant error cases. Decide how updates become visible when multiple caching layers are involved.
 

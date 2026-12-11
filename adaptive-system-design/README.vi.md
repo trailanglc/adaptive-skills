@@ -59,7 +59,7 @@ Với landing, dashboard, mobile, login UI, wireframe hoặc prototype giao di�
 - `SKILL.md`: quy trình chính và điều kiện áp dụng.
 - `references/go-react-stack.md`: lựa chọn Go, Next.js/React và ranh giới giữa backend với client.
 - `references/implementation-profile.md`: baseline Go, PostgreSQL, HTTP/JSON và TypeScript có thể ghi đè.
-- `references/api-contracts.md`: hợp đồng API, compatibility và contract test.
+- `references/api-contracts.md`: hợp đồng API, compatibility, contract test, và cách chọn xuất schema theo ngôn ngữ cùng framework đang dùng.
 - `references/deployment-and-operations.md`: topology, rollout, migration, observability và recovery.
 - `references/design-depth.md`: mức độ phân tích, ước lượng và điều kiện mở rộng.
 - `references/component-decisions.md`: chọn thành phần theo nhu cầu.

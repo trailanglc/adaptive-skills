@@ -6,7 +6,7 @@ Use this only for a new Go and React-based application or when the user asks for
 
 - Start with one Go backend deployable organized into cohesive business modules. Split a service only when independent ownership, scaling, deployment, or fault isolation has a measured benefit.
 - Prefer PostgreSQL when the core data has relationships, constraints, transactions, or evolving queries. Use another store for a concrete access pattern, deployment constraint, or measured limit.
-- Start with HTTP and JSON for browser-facing operations. Maintain an OpenAPI description when it reduces contract drift or enables useful client generation.
+- Start with HTTP and JSON for browser-facing operations. Maintain an OpenAPI description when it reduces contract drift or enables useful client generation. Choose that generator with `api-contracts.md`; this profile does not require a particular OpenAPI library.
 - Use TypeScript for new client code. Choose Next.js when server rendering, pre-rendering, routing, or frontend server behavior helps the product; otherwise a React single-page application can call Go directly.
 - Run durable background work from persisted jobs. It may share the codebase with the API at first while running as a separately controlled process when failure and scaling behavior require it.
 
